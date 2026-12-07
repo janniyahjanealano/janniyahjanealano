@@ -24,8 +24,8 @@ I'm still a beginner at coding and more IT-related stuffs. I'm currently taking 
 
 ### Skillsets
 
-* **Programs:** HTML, CSS, Java, Bash, Python
-* **Databases:** IBM DB2 Cloud
+* **Programs:** HTML, CSS, Java, Bash, Python, Flutter, Dart
+* **Databases:** IBM DB2 Cloud, SQLite
 * **Tools:**  Lucidchart, Jaspersoft Studio, Eclipse, HTML
 
 ---
